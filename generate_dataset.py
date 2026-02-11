@@ -1,5 +1,5 @@
 import pandas as pd
-
+# column for year 1-3 and their quaterly
 quarters = [
     "Q1_Year1","Q2_Year1","Q3_Year1","Q4_Year1",
     "Q1_Year2","Q2_Year2","Q3_Year2","Q4_Year2",
@@ -69,4 +69,8 @@ df = pd.DataFrame(rows)
 df.to_csv("energy_market_dataset.csv", index=False)
 df.to_json("energy_market_dataset.json", orient="records", indent=2)
 
+
+
 print("CSV file generated successfully: energy_market_dataset.csv")
+
+
