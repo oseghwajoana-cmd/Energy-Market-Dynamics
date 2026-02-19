@@ -86,3 +86,7 @@ This repository is part of a broader data analysis project exploring global ener
 The dataset generated here was used to produce analytical visuals and a written report.
 
 Feel free to explore, fork, or reach out if you'd like to discuss the dataset or analysis.  
+
+## 🔗 Related Project  
+The full analytical report and visualisations based on this dataset are available here:  
+https://github.com/<your-username>/Energy-Market-Analysis
